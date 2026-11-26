@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virtual tests · Chlorinated resin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%23f3efe4' width='16' height='16'/%3E%3Ccircle cx='8' cy='8' r='4.2' fill='none' stroke='%238a3c20' stroke-width='1.4'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the workplan</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Chlorinated resin</span>
+        <small>Team workplan · Kigali</small>
+      </a>
+      <nav class="nav" aria-label="Workplan">
+        <a href="index.html">Overview</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="gates.html">Gates</a>
+        <a href="virtual-tests.html" aria-current="page">Virtual tests</a>
+      </nav>
+    </header>
+    <main id="content">
+
+      <header class="page-head">
+        <p class="kicker">On model v2, before 31 Dec</p>
+        <h1>Virtual tests</h1>
+        <p class="lede">DA runs flow, head loss, structure and batch timing. DB runs the chlorine model, the faults and the electrical check. No hardware is bought for these.</p>
+        <p class="talk">G4 on 30 Dec accepts or rejects each result. <a href="tasks/rs-10.html">RS-10</a> sets every result beside a published value.</p>
+      </header>
+      <div class="block"><article class="vt" id="vt1"><h3><span>VT1</span> Residence time</h3><p><a class="tag da" href="assignments/da.html">DA</a> · <a href="tasks/da-07.html">DA-07</a></p><p><strong>Tool.</strong> SolidWorks Flow Simulation</p><p><strong>Method.</strong> CFD of model v2. Tracer, particle study, or local mean age.</p><p><strong>Measured.</strong> Mean residence time and t10, the time for the first 10% of water to leave.</p><p><strong>Pass when.</strong> t10 at least the contact time on the parameter sheet</p></article><article class="vt" id="vt2"><h3><span>VT2</span> Head loss</h3><p><a class="tag da" href="assignments/da.html">DA</a> · <a href="tasks/da-08.html">DA-08</a></p><p><strong>Tool.</strong> Flow Simulation, plus an Ergun / Darcy–Weisbach sheet</p><p><strong>Method.</strong> Pressure drop across each bed and the pipework.</p><p><strong>Measured.</strong> Pressure drop, and whether gravity on the tank top can deliver the design flow.</p><p><strong>Pass when.</strong> Design flow reached with the available head, or a pump sized. CFD and the hand result within 20%.</p></article><article class="vt" id="vt3"><h3><span>VT3</span> Structure</h3><p><a class="tag da" href="assignments/da.html">DA</a> · <a href="tasks/da-09.html">DA-09</a></p><p><strong>Tool.</strong> SolidWorks Simulation (static)</p><p><strong>Method.</strong> The full unit and frame on the tank lid, loaded.</p><p><strong>Measured.</strong> Stress, deflection, factor of safety.</p><p><strong>Pass when.</strong> Factor of safety at least 2.</p></article><article class="vt" id="vt4"><h3><span>VT4</span> Batch timing</h3><p><a class="tag da" href="assignments/da.html">DA</a> · <a href="tasks/da-10.html">DA-10</a></p><p><strong>Tool.</strong> Hand calculation, checked with DB</p><p><strong>Method.</strong> Fill and drain of each stage through its valve.</p><p><strong>Measured.</strong> Fill time, drain time, cycle time.</p><p><strong>Pass when.</strong> Cycles per day deliver the daily volume. Times passed to DB for the controller.</p></article><article class="vt" id="vt5"><h3><span>VT5</span> Process</h3><p><a class="tag db" href="assignments/db.html">DB</a> · <a href="tasks/db-08.html">DB-08</a></p><p><strong>Tool.</strong> Python (NumPy, SciPy, Matplotlib)</p><p><strong>Method.</strong> Sweep flow, dose, pH and temperature through the three-stage model.</p><p><strong>Measured.</strong> Outlet residual, contact time, CT value.</p><p><strong>Pass when.</strong> Outlet 0.2–0.5 mg/L and the contact time met across the design range.</p></article><article class="vt" id="vt6"><h3><span>VT6</span> Control and faults</h3><p><a class="tag db" href="assignments/db.html">DB</a> · <a href="tasks/db-09.html">DB-09</a></p><p><strong>Tool.</strong> Wokwi (ESP32)</p><p><strong>Method.</strong> Scripted cases: high turbidity, low chlorine, high chlorine, sensor unplugged, power loss.</p><p><strong>Measured.</strong> Valve state, alarm, reaction time.</p><p><strong>Pass when.</strong> Release only when every reading is in range. Valve closed and an alarm raised in every fault.</p></article><article class="vt" id="vt7"><h3><span>VT7</span> Electrical</h3><p><a class="tag db" href="assignments/db.html">DB</a> · <a href="tasks/db-10.html">DB-10</a></p><p><strong>Tool.</strong> KiCad rules check and a power-budget sheet</p><p><strong>Method.</strong> Average and peak current, including valve inrush, plus the dashboard mock-up.</p><p><strong>Measured.</strong> Rule errors, average power, peak power.</p><p><strong>Pass when.</strong> Zero rule errors. Supply rated at least 1.5 times peak.</p></article></div>
+    </main>
+    <footer class="foot">Smart chlorinated-resin water filtration · current list 27 Nov – 31 Dec 2026, from model v1. Nothing is filed yet. The reset meeting is Friday 27 Nov.</footer>
+  </div>
+</body>
+</html>

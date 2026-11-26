@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RS · Research lead · Chlorinated resin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%23f3efe4' width='16' height='16'/%3E%3Ccircle cx='8' cy='8' r='4.2' fill='none' stroke='%238a3c20' stroke-width='1.4'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the workplan</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">Chlorinated resin</span>
+        <small>Team workplan · Kigali</small>
+      </a>
+      <nav class="nav" aria-label="Workplan">
+        <a href="../index.html">Overview</a>
+        <a href="../timeline.html">Timeline</a>
+        <a href="../assignments.html" aria-current="page">Assignments</a>
+        <a href="../gates.html">Gates</a>
+        <a href="../virtual-tests.html">Virtual tests</a>
+      </nav>
+    </header>
+    <main id="content">
+
+    <div class="sheet-page rs">
+      <aside class="rail">
+        <p class="step-no">RS</p>
+        <p><span class="stamp wait">Not started</span></p>
+        <p><a href="../assignments.html">All assignments</a></p>
+        <p><a href="#tasks">Tasks</a></p>
+        <p><a href="../gates.html">Decisions</a></p>
+      </aside>
+      <article>
+        <p class="kicker">RS · MSc student</p>
+        <h1>Research lead</h1>
+        <p class="lede">The research lead finds what is already known, in time for the redesign decision on 11 Dec. That evidence is the parameter sheet DA and DB model from.</p>
+        <section class="block"><h2>Responsibilities</h2><ul class="plain"><li>Systematic literature review: chlorinated and N-halamine resins, point-of-use chlorination, dechlorination media, sensor-controlled treatment</li><li>Standards review: WHO guidelines, RS EAS 12:2018, draft DARS 2232:2026</li><li>Review of existing products and patents, and a statement of what is new in this system</li><li>The design parameter sheet, the main hand-off to DA and DB</li><li>Comparison of each simulation result with published values, for <a href="../gates.html#g4">G4</a></li></ul></section>
+        <section class="block" id="tasks"><h2>Tasks to 31 Dec</h2><div class="table-wrap"><table class="sheet"><thead><tr><th>ID</th><th>Due</th><th>Type</th><th>Task</th><th>Output</th></tr></thead><tbody><tr><td><a href="../tasks/rs-01.html">RS-01</a></td><td>Mon 30 Nov</td><td>Research</td><td>Search protocol: databases, search strings, inclusion rules</td><td>Protocol (1 page)</td></tr>
+<tr><td><a href="../tasks/rs-02.html">RS-02</a></td><td>Fri 4 Dec</td><td>Research</td><td>Standards table: WHO, RS EAS 12:2018, DARS 2232:2026 limits for chlorine, pH, turbidity, E. coli, by-products</td><td>Cited target table</td></tr>
+<tr><td><a href="../tasks/rs-03.html">RS-03</a></td><td>Mon 7 Dec</td><td>Research</td><td>Chlorinated / N-halamine resin: chlorine loading, release rate, recharge, availability in Rwanda</td><td>Brief, max 3 pages</td></tr>
+<tr><td><a href="../tasks/rs-04.html">RS-04</a></td><td>Tue 8 Dec</td><td>Research</td><td>Neutralising media and how to stop at 0.2–0.5 mg/L instead of zero</td><td>Brief, max 3 pages</td></tr>
+<tr><td><a href="../tasks/rs-05.html">RS-05</a></td><td>Wed 9 Dec</td><td>Research</td><td>Existing systems and patents that combine chlorination, dechlorination and sensors</td><td>Comparison table; novelty statement</td></tr>
+<tr><td><a href="../tasks/rs-06.html">RS-06</a></td><td>Thu 10 Dec</td><td>Research</td><td>Design parameter sheet v1: contact time, release and decay constants, neutraliser contact time, media grain size, sensor ranges</td><td>Parameter sheet for DA and DB</td></tr>
+<tr><td><a href="../tasks/rs-07.html">RS-07</a></td><td>Fri 11 Dec</td><td>Research</td><td>Present literature answers to the v1 problems at <a href="../gates.html#g2">G2</a></td><td>Slides with sources</td></tr>
+<tr><td><a href="../tasks/rs-08.html">RS-08</a></td><td>Thu 17 Dec</td><td>Research</td><td>Evidence on low-cost chlorine, ORP and turbidity sensors (accuracy, drift, maintenance)</td><td>Sensor evidence note for DB</td></tr>
+<tr><td><a href="../tasks/rs-09.html">RS-09</a></td><td>Wed 23 Dec</td><td>Research</td><td>Literature review chapter</td><td>Chapter draft</td></tr>
+<tr><td><a href="../tasks/rs-10.html">RS-10</a></td><td>Tue 29 Dec</td><td>Research</td><td>Compare each simulation result with published values</td><td>Validation note for <a href="../gates.html#g4">G4</a></td></tr></tbody></table></div></section>
+        <section class="block" id="parameters"><h2>Design parameter sheet</h2><p class="talk">What <a href="../tasks/rs-06.html">RS-06</a> has to hand DA and DB before they size model v2.</p><div class="table-wrap"><table class="sheet"><thead><tr><th>Parameter</th><th>Unit</th><th>Used by</th></tr></thead><tbody><tr><td>Source water ranges: pH, turbidity, temperature, chlorine demand</td><td>pH, NTU, °C, mg/L</td><td>DA, DB</td></tr>
+<tr><td>Users served and daily volume</td><td>people, L/day</td><td>DA</td></tr>
+<tr><td>Chlorine release rate of the media (first-order constant if available)</td><td>mg/L per L treated; 1/min</td><td>DB</td></tr>
+<tr><td>Required contact time at the expected pH and temperature</td><td>min</td><td>DA, DB</td></tr>
+<tr><td>Chlorine decay constant in stored water</td><td>1/h</td><td>DB</td></tr>
+<tr><td>Neutraliser removal rate versus empty-bed contact time, and capacity</td><td>1/min; L per kg</td><td>DA, DB</td></tr>
+<tr><td>Media grain size, bed porosity and density</td><td>mm, –, kg/m³</td><td>DA</td></tr>
+<tr><td>Sensor ranges, accuracy and response time</td><td>per sensor</td><td>DB</td></tr>
+<tr><td>Materials compatible with chlorine at the design dose</td><td>—</td><td>DA</td></tr></tbody></table></div></section><section class="block" id="a1"><h2>A1. Disinfection media, Stage 1</h2><p class="talk">The brief is <a href="../tasks/rs-03.html">RS-03</a>.</p><ul class="plain"><li>How does chlorinated / N-halamine resin hold chlorine, and does it kill on contact, by releasing chlorine, or both?</li><li>What chlorine loading and release rate have published resins reached, and how do flow, pH and temperature change them?</li><li>How many litres does one charge treat, and how is it recharged safely?</li><li>Can it be bought and shipped to Rwanda, or must it be made? What would making it require?</li><li>Fallback: NaDCC or TCCA tablet feeders — dose stability, price, approval for drinking water.</li><li>Which disinfection by-products form at our dose, and what are their limits?</li></ul></section><section class="block" id="a2"><h2>A2. Neutralisation, Stage 3</h2><p class="talk">The brief is <a href="../tasks/rs-04.html">RS-04</a>.</p><ul class="plain"><li>What is a typical chlorine demand for surface and ground water in Rwanda?</li><li>Which Stage 2 medium removes particles without consuming much chlorine?</li><li>Activated carbon, catalytic carbon, sulfite, thiosulfate, ascorbic acid, KDF: capacity, contact time, pH effect, replacement interval.</li><li>How can Stage 3 stop at 0.2–0.5 mg/L instead of zero?</li><li>How is bacterial growth in a carbon bed prevented?</li></ul></section><section class="block"><h2>Existing work</h2><p class="talk"><a href="../tasks/rs-05.html">RS-05</a>.</p><ul class="plain"><li>Which point-of-use or community systems already combine chlorination, dechlorination and sensors?</li><li>What did they measure, and what did they get wrong?</li><li>Which patents cover chlorinated resin cartridges or sensor-gated release?</li></ul></section><section class="block"><h2>Suggested search strings</h2><ul class="search"><li>(&quot;N-halamine&quot; OR &quot;chlorinated resin&quot; OR &quot;halogenated resin&quot;) AND (&quot;water disinfection&quot; OR &quot;point-of-use&quot;)</li><li>(&quot;dechlorination&quot; OR &quot;chlorine removal&quot;) AND (&quot;activated carbon&quot; OR &quot;KDF&quot;) AND kinetics</li><li>(&quot;chlorine decay&quot; AND &quot;first-order&quot;) AND (&quot;storage tank&quot; OR &quot;household&quot;)</li><li>(&quot;free chlorine sensor&quot; OR &quot;ORP&quot;) AND (&quot;low-cost&quot; OR &quot;IoT&quot;) AND &quot;drinking water&quot;</li></ul></section><section class="block" id="handoffs"><h2>Hand-offs</h2><div class="table-wrap"><table class="sheet"><thead><tr><th>Receives</th><th>From</th><th>Gives</th><th>To</th></tr></thead><tbody><tr><td>Journal access and the standards</td><td>PL</td><td>Parameter sheet v1</td><td>DA, DB</td></tr>
+<tr><td>Simulation results</td><td>DA, DB</td><td>Validation note</td><td><a href="../gates.html#g4">G4</a></td></tr></tbody></table></div></section><section class="block" id="tools"><h2>Tools</h2><p class="talk">Zotero, Google Scholar, ScienceDirect or Scopus through the university library, Research4Life, Google Patents, and Excel for the extraction matrix.</p></section>
+      </article>
+    </div>
+    </main>
+    <footer class="foot">Smart chlorinated-resin water filtration · current list 27 Nov – 31 Dec 2026, from model v1. Nothing is filed yet. The reset meeting is Friday 27 Nov.</footer>
+  </div>
+</body>
+</html>

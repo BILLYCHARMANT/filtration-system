@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DB · Design engineer B · Chlorinated resin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%23f3efe4' width='16' height='16'/%3E%3Ccircle cx='8' cy='8' r='4.2' fill='none' stroke='%238a3c20' stroke-width='1.4'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the workplan</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">Chlorinated resin</span>
+        <small>Team workplan · Kigali</small>
+      </a>
+      <nav class="nav" aria-label="Workplan">
+        <a href="../index.html">Overview</a>
+        <a href="../timeline.html">Timeline</a>
+        <a href="../assignments.html" aria-current="page">Assignments</a>
+        <a href="../gates.html">Gates</a>
+        <a href="../virtual-tests.html">Virtual tests</a>
+      </nav>
+    </header>
+    <main id="content">
+
+    <div class="sheet-page db">
+      <aside class="rail">
+        <p class="step-no">DB</p>
+        <p><span class="stamp wait">Not started</span></p>
+        <p><a href="../assignments.html">All assignments</a></p>
+        <p><a href="#tasks">Tasks</a></p>
+        <p><a href="../gates.html">Decisions</a></p>
+      </aside>
+      <article>
+        <p class="kicker">DB · BSc student</p>
+        <h1>Design engineer B</h1>
+        <p class="lede">Design engineer B starts from the electronics already in model v1. Through 31 Dec that becomes a sensor shortlist, a KiCad schematic, firmware in Wokwi, and three virtual tests.</p>
+        <section class="block"><h2>Responsibilities</h2><ul class="plain"><li>Audit the v1 electronics: board position, missing valves and sensors, I/O count, power supply</li><li>Sensor selection and placement, together with DA</li><li>Control logic and ESP32 firmware, tested in Wokwi</li><li>Chlorine process model: release in Stage 1, decay during contact, removal in Stage 3</li><li>Virtual tests <a href="../virtual-tests.html">VT5–VT7</a> and a dashboard mock-up</li></ul></section>
+        <section class="block" id="tasks"><h2>Tasks to 31 Dec</h2><div class="table-wrap"><table class="sheet"><thead><tr><th>ID</th><th>Due</th><th>Type</th><th>Task</th><th>Output</th></tr></thead><tbody><tr><td><a href="../tasks/db-01.html">DB-01</a></td><td>Mon 30 Nov</td><td>Technical</td><td>Audit the v1 electronics: board position, missing valves and sensors, I/O count, power supply</td><td>Electronics issue list</td></tr>
+<tr><td><a href="../tasks/db-02.html">DB-02</a></td><td>Fri 4 Dec</td><td>Technical</td><td>Sensor survey: chlorine (amperometric), ORP, pH, turbidity, flow, level; price and delivery time</td><td>Sensor shortlist; long-lead purchase list for PL</td></tr>
+<tr><td><a href="../tasks/db-03.html">DB-03</a></td><td>Tue 8 Dec</td><td>Technical</td><td>Process model v0 in Python: chlorine release, decay during contact, removal in Stage 3</td><td>Jupyter notebook</td></tr>
+<tr><td><a href="../tasks/db-04.html">DB-04</a></td><td>Thu 10 Dec</td><td>Technical</td><td>Control logic as a state machine: Fill, Hold, Measure, Release or Reject, Flush, Alarm; valve closed by default</td><td>State diagram; threshold table</td></tr>
+<tr><td><a href="../tasks/db-05.html">DB-05</a></td><td>Wed 16 Dec</td><td>Technical</td><td>KiCad schematic: ESP32, external ADC, sensor interfaces, valve drivers, power; power budget</td><td>Schematic; power budget</td></tr>
+<tr><td><a href="../tasks/db-06.html">DB-06</a></td><td>Thu 17 Dec</td><td>Technical</td><td>Give DA the sizes and positions of sensors, board and cable entries for model v2</td><td>Dimension list</td></tr>
+<tr><td><a href="../tasks/db-07.html">DB-07</a></td><td>Tue 22 Dec</td><td>Technical</td><td>Firmware v1 in the Wokwi ESP32 simulator: emulated sensors, state machine, valve relays, data log</td><td>Wokwi project; code repository</td></tr>
+<tr><td><a href="../tasks/db-08.html">DB-08</a></td><td>Mon 28 Dec</td><td>Technical</td><td><a href="../virtual-tests.html#vt5">VT5</a>: process model sweep of flow, dose, pH and temperature; outlet chlorine 0.2–0.5 mg/L</td><td><a href="../virtual-tests.html#vt5">VT5</a> plots; operating window</td></tr>
+<tr><td><a href="../tasks/db-09.html">DB-09</a></td><td>Tue 29 Dec</td><td>Technical</td><td><a href="../virtual-tests.html#vt6">VT6</a>: control and fault tests (high turbidity, low or high chlorine, sensor unplugged, power loss)</td><td><a href="../virtual-tests.html#vt6">VT6</a> test log</td></tr>
+<tr><td><a href="../tasks/db-10.html">DB-10</a></td><td>Wed 30 Dec</td><td>Technical</td><td><a href="../virtual-tests.html#vt7">VT7</a>: electrical rules check, peak and average power; dashboard mock-up</td><td>Check sheet; dashboard prototype</td></tr></tbody></table></div></section>
+        <section class="block" id="model"><h2>Process model</h2><div class="prose"><p><a href="../tasks/db-03.html">DB-03</a> treats each stage as first-order. Chlorine remaining after contact time t:</p><p class="formula"><span>C(t) = C<sub>0</sub> e<sup>−kt</sup></span></p><p>Chlorine leaving the neutraliser, where EBCT is the empty-bed contact time:</p><p class="formula"><span>C<sub>out</sub> = C<sub>in</sub> e<sup>−k<sub>d</sub> · EBCT</sup></span></p><p>Release rate, k and k<sub>d</sub> come from the <a href="rs.html#parameters">parameter sheet</a>. A value that is not in the literature is marked as an assumption and named in the January plan.</p></div></section><section class="block" id="tests"><h2>Virtual tests</h2><div class="table-wrap"><table class="sheet"><thead><tr><th>Test</th><th>Task</th><th>Pass when</th></tr></thead><tbody><tr><td><a href="../virtual-tests.html#vt5">VT5 Process</a></td><td><a href="../tasks/db-08.html">DB-08</a></td><td>Outlet 0.2–0.5 mg/L and the contact time met across the design range.</td></tr>
+<tr><td><a href="../virtual-tests.html#vt6">VT6 Control and faults</a></td><td><a href="../tasks/db-09.html">DB-09</a></td><td>Release only when every reading is in range. Valve closed and an alarm raised in every fault.</td></tr>
+<tr><td><a href="../virtual-tests.html#vt7">VT7 Electrical</a></td><td><a href="../tasks/db-10.html">DB-10</a></td><td>Zero rule errors. Supply rated at least 1.5 times peak.</td></tr></tbody></table></div></section><section class="block" id="handoffs"><h2>Hand-offs</h2><div class="table-wrap"><table class="sheet"><thead><tr><th>Receives</th><th>From</th><th>Gives</th><th>To</th></tr></thead><tbody><tr><td>Parameter sheet and sensor evidence</td><td>RS</td><td>Sensor sizes and positions</td><td>DA</td></tr>
+<tr><td>Fill and drain times</td><td>DA</td><td><a href="../virtual-tests.html">VT5–VT7</a> results and the dashboard</td><td>PL, <a href="../gates.html#g4">G4</a></td></tr></tbody></table></div></section><section class="block" id="tools"><h2>Tools</h2><p class="talk">Python with Jupyter, KiCad, the Wokwi ESP32 simulator, and Git.</p></section>
+      </article>
+    </div>
+    </main>
+    <footer class="foot">Smart chlorinated-resin water filtration · current list 27 Nov – 31 Dec 2026, from model v1. Nothing is filed yet. The reset meeting is Friday 27 Nov.</footer>
+  </div>
+</body>
+</html>

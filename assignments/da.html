@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DA · Design engineer A · Chlorinated resin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%23f3efe4' width='16' height='16'/%3E%3Ccircle cx='8' cy='8' r='4.2' fill='none' stroke='%238a3c20' stroke-width='1.4'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the workplan</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">Chlorinated resin</span>
+        <small>Team workplan · Kigali</small>
+      </a>
+      <nav class="nav" aria-label="Workplan">
+        <a href="../index.html">Overview</a>
+        <a href="../timeline.html">Timeline</a>
+        <a href="../assignments.html" aria-current="page">Assignments</a>
+        <a href="../gates.html">Gates</a>
+        <a href="../virtual-tests.html">Virtual tests</a>
+      </nav>
+    </header>
+    <main id="content">
+
+    <div class="sheet-page da">
+      <aside class="rail">
+        <p class="step-no">DA</p>
+        <p><span class="stamp wait">Not started</span></p>
+        <p><a href="../assignments.html">All assignments</a></p>
+        <p><a href="#tasks">Tasks</a></p>
+        <p><a href="../gates.html">Decisions</a></p>
+      </aside>
+      <article>
+        <p class="kicker">DA · BSc student (Orlando)</p>
+        <h1>Design engineer A</h1>
+        <p class="lede">Design engineer A starts from the existing SolidWorks tank, model v1. The job through 31 Dec is to audit it, redesign it with DB, and prove model v2 in flow and structure.</p>
+        <section class="block"><h2>Responsibilities</h2><ul class="plain"><li>Audit model v1 against the eight review points and the drawing standard</li><li>Hand calculations: daily demand, flow rate, residence time, head loss</li><li>SolidWorks model v2, drawings and a complete bill of materials</li><li>Virtual tests <a href="../virtual-tests.html">VT1–VT4</a> on model v2</li><li>Model v3 updates, renders and an exploded view by 31 Dec</li></ul></section>
+        <section class="block" id="tasks"><h2>Tasks to 31 Dec</h2><div class="table-wrap"><table class="sheet"><thead><tr><th>ID</th><th>Due</th><th>Type</th><th>Task</th><th>Output</th></tr></thead><tbody><tr><td><a href="../tasks/da-01.html">DA-01</a></td><td>Mon 30 Nov</td><td>Technical</td><td>Audit model v1 against the review points and the drawing standard</td><td>v1 issue register with a proposed fix per issue</td></tr>
+<tr><td><a href="../tasks/da-02.html">DA-02</a></td><td>Fri 4 Dec</td><td>Technical</td><td>Hand calculations: daily demand, flow rate, residence time of each v1 cylinder, gravity head available</td><td>Sizing sheet (Excel)</td></tr>
+<tr><td><a href="../tasks/da-03.html">DA-03</a></td><td>Tue 8 Dec</td><td>Technical</td><td>Baseline CFD of v1: flow paths and residence time in the current cylinders</td><td>Flow Simulation study; result sheet</td></tr>
+<tr><td><a href="../tasks/da-04.html">DA-04</a></td><td>Thu 10 Dec</td><td>Technical</td><td>Two or three redesign options with DB: bigger or batch-mode stages, pre-filter, dry electronics compartment, reject line, access lids</td><td>Option sketches; scoring matrix</td></tr>
+<tr><td><a href="../tasks/da-05.html">DA-05</a></td><td>Thu 17 Dec</td><td>Technical</td><td>Model v2 in SolidWorks: chosen option with valves, sensor ports, pre-filter, reject and drain lines, sampling taps</td><td>SolidWorks assembly v2</td></tr>
+<tr><td><a href="../tasks/da-06.html">DA-06</a></td><td>Fri 18 Dec</td><td>Technical</td><td>Drawing set v2 and full BOM (valves, sensors, pump, media, seals, food-grade materials)</td><td>Drawing package v2</td></tr>
+<tr><td><a href="../tasks/da-07.html">DA-07</a></td><td>Tue 22 Dec</td><td>Technical</td><td><a href="../virtual-tests.html#vt1">VT1</a>: CFD residence time of v2; t10 (time for the first 10% of water to leave) against the required contact time</td><td><a href="../virtual-tests.html#vt1">VT1</a> result sheet</td></tr>
+<tr><td><a href="../tasks/da-08.html">DA-08</a></td><td>Wed 23 Dec</td><td>Technical</td><td><a href="../virtual-tests.html#vt2">VT2</a>: head loss through media and pipes; gravity flow versus need for a pump</td><td><a href="../virtual-tests.html#vt2">VT2</a> result sheet</td></tr>
+<tr><td><a href="../tasks/da-09.html">DA-09</a></td><td>Mon 28 Dec</td><td>Technical</td><td><a href="../virtual-tests.html#vt3">VT3</a>: structural check of the unit and frame on the tank lid when full</td><td><a href="../virtual-tests.html#vt3">VT3</a> result sheet</td></tr>
+<tr><td><a href="../tasks/da-10.html">DA-10</a></td><td>Tue 29 Dec</td><td>Technical</td><td><a href="../virtual-tests.html#vt4">VT4</a>: fill and drain times per stage for batch operation, with DB</td><td>Timing sheet for the controller</td></tr>
+<tr><td><a href="../tasks/da-11.html">DA-11</a></td><td>Thu 31 Dec</td><td>Technical</td><td>Model v3 updates from <a href="../virtual-tests.html">VT1–VT4</a>; renders and exploded view</td><td>Updated model; images</td></tr></tbody></table></div></section>
+        <section class="block" id="v1"><h2>Model v1 review points</h2><p class="talk">DA-01 audits these. A fix for each one has to show up in model v2.</p><ol class="plain"><li><strong>Contact time.</strong> The three cylinders hold a small volume, so water flowing through gets seconds of chlorine contact instead of about 30 minutes.</li><li><strong>No pre-filter.</strong> Muddy water goes straight into the chlorine stage, which weakens disinfection and creates by-products.</li><li><strong>Electronics inside the wet box.</strong> The ESP32 board sits beside the water cylinders.</li><li><strong>No reject route.</strong> Nothing shows where water goes when the sensors say the water is not safe. There is no reject, return or drain line.</li><li><strong>BOM incomplete.</strong> The bill of materials has no solenoid valves, sensors, pump, filter media or seals, and the DESCRIPTION column is empty.</li><li><strong>Sensor positions not modelled.</strong> There are no ports or flow cells for chlorine, pH, turbidity or flow probes.</li><li><strong>Media access.</strong> The model shows no way to refill or recharge the resin and neutraliser without taking the unit apart.</li><li><strong>Drawing standard.</strong> There are no dimensions or tolerances, and the PVC is not specified as food-grade.</li></ol></section><section class="block" id="tests"><h2>Virtual tests</h2><div class="table-wrap"><table class="sheet"><thead><tr><th>Test</th><th>Task</th><th>Pass when</th></tr></thead><tbody><tr><td><a href="../virtual-tests.html#vt1">VT1 Residence time</a></td><td><a href="../tasks/da-07.html">DA-07</a></td><td>t10 at least the contact time on the parameter sheet</td></tr>
+<tr><td><a href="../virtual-tests.html#vt2">VT2 Head loss</a></td><td><a href="../tasks/da-08.html">DA-08</a></td><td>Design flow reached with the available head, or a pump sized. CFD and the hand result within 20%.</td></tr>
+<tr><td><a href="../virtual-tests.html#vt3">VT3 Structure</a></td><td><a href="../tasks/da-09.html">DA-09</a></td><td>Factor of safety at least 2.</td></tr>
+<tr><td><a href="../virtual-tests.html#vt4">VT4 Batch timing</a></td><td><a href="../tasks/da-10.html">DA-10</a></td><td>Cycles per day deliver the daily volume. Times passed to DB for the controller.</td></tr></tbody></table></div></section><section class="block" id="handoffs"><h2>Hand-offs</h2><div class="table-wrap"><table class="sheet"><thead><tr><th>Receives</th><th>From</th><th>Gives</th><th>To</th></tr></thead><tbody><tr><td>Parameter sheet, and the v1 issue list once <a href="../gates.html#g1">G1</a> accepts it</td><td>RS, PL</td><td>Stage volumes, flow rates, fill and drain times</td><td>DB</td></tr>
+<tr><td>Sensor and electronics sizes</td><td>DB</td><td>Model v2, drawings, BOM</td><td>PL</td></tr></tbody></table></div></section><section class="block" id="tools"><h2>Tools</h2><p class="talk">SolidWorks (parts, assemblies, drawings, Simulation, Flow Simulation) and Excel for the hand calculations.</p></section>
+      </article>
+    </div>
+    </main>
+    <footer class="foot">Smart chlorinated-resin water filtration · current list 27 Nov – 31 Dec 2026, from model v1. Nothing is filed yet. The reset meeting is Friday 27 Nov.</footer>
+  </div>
+</body>
+</html>

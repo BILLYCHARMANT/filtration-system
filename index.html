@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Current team list for the chlorinated-resin filter, 27 Nov to 31 Dec 2026, starting from SolidWorks model v1.">
+  <title>Chlorinated resin · December list</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%23f3efe4' width='16' height='16'/%3E%3Ccircle cx='8' cy='8' r='4.2' fill='none' stroke='%238a3c20' stroke-width='1.4'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the workplan</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Chlorinated resin</span>
+        <small>Team workplan · Kigali</small>
+      </a>
+      <nav class="nav" aria-label="Workplan">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="gates.html">Gates</a>
+        <a href="virtual-tests.html">Virtual tests</a>
+      </nav>
+    </header>
+    <main id="content">
+
+      <div class="hero">
+        <p class="kicker">Current list · 27 Nov – 31 Dec 2026</p>
+        <h1>Smart chlorinated-resin water filtration</h1>
+        <p class="lede">The existing SolidWorks tank is model v1, and it is the starting point. By 31 December the team turns it into a research-backed, simulation-tested model v2, ready for fabrication in January.</p>
+        <p class="talk">Today is Thursday 26 Nov. The reset meeting is tomorrow: freeze this file as the v1 baseline and confirm who holds which page. Nothing on the list is filed yet. No task sits on 25 or 26 December.</p>
+      </div>
+      <section class="week" aria-label="Coming work">
+        <div class="side-switch" role="radiogroup" aria-label="Which dates">
+          <input type="radio" name="when" id="side-now" checked>
+          <label for="side-now">Tomorrow</label>
+          <input type="radio" name="when" id="side-next">
+          <label for="side-next">30 Nov – 2 Dec</label>
+        </div>
+        <div class="now"><ol><li><a href="tasks/pl-01.html"><strong>Reset meeting</strong><span class="meta">PL-01 · Fri 27 Nov · Technical · PhD holder</span></a></li></ol></div>
+        <div class="later"><ol><li><a href="tasks/da-01.html"><strong>Audit model v1 against the review points and the drawing standard</strong><span class="meta">DA-01 · Mon 30 Nov · Technical · BSc student (Orlando)</span></a></li><li><a href="tasks/db-01.html"><strong>Audit the v1 electronics</strong><span class="meta">DB-01 · Mon 30 Nov · Technical · BSc student</span></a></li><li><a href="tasks/rs-01.html"><strong>Search protocol</strong><span class="meta">RS-01 · Mon 30 Nov · Research · MSc student</span></a></li><li><a href="tasks/pl-02.html"><strong>Secure resources</strong><span class="meta">PL-02 · Tue 1 Dec · Technical · PhD holder</span></a></li><li><a href="tasks/pl-03.html"><strong>Chair G1 Model v1 review</strong><span class="meta">PL-03 · Wed 2 Dec · Technical · PhD holder</span></a></li></ol></div>
+      </section>
+      <section class="block">
+        <h2>How December runs</h2>
+        <ol class="path"><li>Freeze v1</li><li>Audit</li><li>Research and numbers</li><li>Redesign</li><li>Model v2</li><li>Virtual tests</li><li>31 Dec package</li></ol>
+        <p class="talk">Monday is a 30-minute stand-up: done, next, blocked. Friday is the one-hour review, and <a href="tasks/pl-09.html">PL-09</a> files the notes. Bring a paper, a calculation, a model or a result.</p>
+      </section>
+      <section class="block" id="v1">
+        <h2>What is wrong with model v1</h2>
+        <p class="talk"><a href="tasks/da-01.html">DA-01</a> confirms this list or adds to it. Every point needs a fix in model v2. <a href="tasks/db-01.html">DB-01</a> audits the electronics on the same model.</p>
+        <ol class="plain"><li><strong>Contact time.</strong> The three cylinders hold a small volume, so water flowing through gets seconds of chlorine contact instead of about 30 minutes.</li><li><strong>No pre-filter.</strong> Muddy water goes straight into the chlorine stage, which weakens disinfection and creates by-products.</li><li><strong>Electronics inside the wet box.</strong> The ESP32 board sits beside the water cylinders.</li><li><strong>No reject route.</strong> Nothing shows where water goes when the sensors say the water is not safe. There is no reject, return or drain line.</li><li><strong>BOM incomplete.</strong> The bill of materials has no solenoid valves, sensors, pump, filter media or seals, and the DESCRIPTION column is empty.</li><li><strong>Sensor positions not modelled.</strong> There are no ports or flow cells for chlorine, pH, turbidity or flow probes.</li><li><strong>Media access.</strong> The model shows no way to refill or recharge the resin and neutraliser without taking the unit apart.</li><li><strong>Drawing standard.</strong> There are no dimensions or tolerances, and the PVC is not specified as food-grade.</li></ol>
+      </section>
+      <section class="block" id="system">
+        <h2>The system, as drawn in v1</h2>
+        <p class="talk">Raw water is meant to pass through three containers on top of the tank before it can enter. Hover a stage, or tab to it. The drawing is not a decision yet.</p>
+        <div class="train"><a class="part" href="#q1"><span class="eyebrow">Stage 1</span><strong>Disinfection</strong><span class="hint">A column of chlorinated resin that releases free chlorine. Model v1 puts this first. Q1 asks whether particles have to come out before that.</span></a><div class="pipe" aria-hidden="true"></div><a class="part" href="#q3"><span class="eyebrow">Stage 2</span><strong>Contact and polishing</strong><span class="hint">Time for the chlorine to act. In model v1 the cylinders give seconds, not about 30 minutes. That is review point 1.</span></a><div class="pipe" aria-hidden="true"></div><a class="part" href="#q2"><span class="eyebrow">Stage 3</span><strong>Neutralisation</strong><span class="hint">Brings leftover chlorine down to a drinkable residual, not to zero. Q2 and Q5.</span></a><div class="pipe" aria-hidden="true"></div><a class="part" href="#q6"><span class="eyebrow">After the stages</span><strong>Valve, held by the ESP32</strong><span class="hint">Opens only when the readings agree. Closed by default. Model v1 has this board in the wet box, and no reject line.</span></a><div class="pipe" aria-hidden="true"></div><a class="part" href="#targets"><span class="eyebrow">Below the valve</span><strong>Drinking-water tank</strong><span class="hint">Only water the valve has released. Targets below are for this inlet, still to be checked against the Rwanda standard.</span></a></div>
+        <p class="rule">The drinking-tank valve is closed by default, and it stays closed on any missing reading, sensor fault or power loss.</p>
+      </section>
+      <section class="block" id="targets">
+        <h2>Targets at the tank inlet</h2>
+        <p class="talk">To be confirmed against RS EAS 12:2018 and draft DARS 2232:2026. <a href="tasks/rs-02.html">RS-02</a> cites each limit by document and clause.</p>
+        <div class="table-wrap"><table class="sheet"><thead><tr><th>Parameter</th><th>Target at tank inlet</th><th>Basis</th></tr></thead><tbody><tr><td>Free residual chlorine</td><td>0.2–0.5 mg/L if pH &lt; 8; 0.4–1.0 mg/L if pH &gt; 8</td><td>MSF / WHO practice</td></tr>
+<tr><td>Chlorine contact time</td><td>≥ 30 min at pH ≤ 8; ≥ 60 min at pH &gt; 8</td><td>MSF / WHO practice</td></tr>
+<tr><td>Turbidity before chlorination</td><td>&lt; 5 NTU (aim &lt; 1 NTU)</td><td>WHO technical notes</td></tr>
+<tr><td>pH</td><td>6.5–8.5</td><td>Confirm in RS EAS 12</td></tr>
+<tr><td>E. coli</td><td>0 CFU per 100 mL</td><td>WHO / EAS 12</td></tr>
+<tr><td>Chlorine maximum</td><td>≤ 5 mg/L</td><td>WHO guideline value</td></tr></tbody></table></div>
+      </section>
+      <section class="block" id="questions">
+        <h2>Six questions the redesign has to answer</h2>
+        <p class="talk">The research lead brings literature answers to G2 on 11 Dec. The chosen option has to deal with them, not park them.</p>
+        <article class="q" id="q1"><h3><span>Q1</span> Particles must come out before chlorine goes in.</h3><p>Turbidity shields bacteria from chlorine and organic matter consumes it, forming disinfection by-products such as trihalomethanes. WHO guidance treats water above 5 NTU as not ready for chlorination. The current order puts chlorine first, so the team must decide between (a) adding a sediment pre-filter, cartridge or sand, ahead of Stage 1, or (b) re-ordering so Stage 1 filters and Stage 2 disinfects.</p></article><article class="q" id="q2"><h3><span>Q2</span> Neutralise the excess, not all of the chlorine.</h3><p>If Stage 3 removes every trace of chlorine, water stored in the tank has no protection against recontamination. WHO describes the right approach as superchlorination followed by dechlorination: a high dose for fast disinfection, then reduction of only the excess. Stage 3 should therefore bring chlorine down to 0.2–0.5 mg/L, not to zero.</p></article><article class="q" id="q3"><h3><span>Q3</span> Contact time versus container size.</h3><p>Residence time is container volume divided by flow rate. A 1 L cylinder at 2 L/min gives 30 seconds, far short of the 30 minutes chlorine needs. Options: (a) batch mode — fill a stage, close the valve, hold, measure, then release; (b) a much larger contact volume; (c) use part of the tank as the contact chamber. Batch mode fits the sensor-gated idea best and should be modelled and simulated first.</p></article><article class="q" id="q4"><h3><span>Q4</span> Which chlorine source.</h3><p>Commercial N-halamine (chlorine-loaded) resin beads are rare locally. A Stellenbosch University study made its own resin by grafting hydantoin onto a resin and chlorinating it with NaDCC, reaching 6.18% chlorine by mass. Alternatives are slow-dissolving NaDCC or TCCA tablets in an erosion feeder. Decide on availability, chlorine-release stability, recharge method and cost.</p></article><article class="q" id="q5"><h3><span>Q5</span> Which neutralising medium.</h3><p>Candidates: granular or catalytic activated carbon (it also removes taste, odour and by-products), sodium sulfite or thiosulfate, ascorbic acid, KDF media. Compare capacity, contact time needed, whether it overshoots to zero chlorine, and the replacement interval.</p></article><article class="q" id="q6"><h3><span>Q6</span> Which sensors make the release decision.</h3><p>Free-chlorine (amperometric) probes are accurate but costly and need maintenance. ORP probes are cheap but only an indirect measure, and they depend on pH. A defensible minimum set is free chlorine or ORP, plus pH, turbidity, temperature, flow and level, every one calibrated against a DPD reference kit.</p></article>
+      </section>
+      <section class="block"><h2>Who holds what</h2><ul class="holders"><li><a href="assignments/pl.html"><span class="name">Project lead</span><span class="job">PhD holder</span><span class="latest">Chairs the December decisions, resources, the risk register, and the 31 Dec report.</span></a></li><li><a href="assignments/rs.html"><span class="name">Research lead</span><span class="job">MSc student</span><span class="latest">Standards, the resin and neutraliser briefs, the parameter sheet, and the check of simulation results against published values.</span></a></li><li><a href="assignments/da.html"><span class="name">Design engineer A</span><span class="job">BSc student (Orlando)</span><span class="latest">The model v1 audit, sizing, the redesign options, SolidWorks model v2, and VT1–VT4.</span></a></li><li><a href="assignments/db.html"><span class="name">Design engineer B</span><span class="job">BSc student</span><span class="latest">The v1 electronics audit, sensors, the chlorine model, the ESP32 state machine, and VT5–VT7.</span></a></li></ul></section>
+      <section class="block"><h2>References already on the table</h2><ol class="refs"><li><span>1</span> Investigating the feasibility of a chlorinated resin for water disinfection in rural and peri-urban areas — Stellenbosch University, 2024. Closest published match to Stage 1.</li><li><span>2</span> N-Chloramine functionalized polymer gels for point-of-use water disinfection — Water, 2024.</li><li><span>3</span> Biocidal and rechargeable N-halamine nanofibrous membranes for water disinfection — ACS Biomaterials Science &amp; Engineering, 2017.</li><li><span>4</span> US7687072B2 — Biocidal particles of methylated polystyrene (N-halamine beads).</li><li><span>5</span> WHO Guidelines for Drinking-water Quality, Annex 5: treatment methods and performance.</li><li><span>6</span> WHO treatment methods and performance: superchlorination and dechlorination.</li><li><span>7</span> WHO Technical Note 11: measuring chlorine levels in water supplies.</li><li><span>8</span> MSF: supply of safe water (residual and contact time) and batch chlorination.</li><li><span>9</span> Rwanda Standards Board: RS EAS 12:2018 Potable water — Specification, and draft DARS 2232:2026.</li><li><span>10</span> Long-term performance of low-cost free chlorine sensors (Prussian blue) — EPFL.</li><li><span>11</span> Low-cost easy-to-use free chlorine sensor for monitoring drinking water — McMaster University, 2018.</li></ol></section>
+    </main>
+    <footer class="foot">Smart chlorinated-resin water filtration · current list 27 Nov – 31 Dec 2026, from model v1. Nothing is filed yet. The reset meeting is Friday 27 Nov.</footer>
+  </div>
+</body>
+</html>
